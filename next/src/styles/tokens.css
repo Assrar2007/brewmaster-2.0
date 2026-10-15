@@ -1,0 +1,18 @@
+:root {
+  color-scheme: light;
+  --canvas: #f7f6f3;
+  --surface: #ffffff;
+  --ink: #302d29;
+  --muted: #827a72;
+  --line: #e9e3db;
+  --espresso: #795548;
+  --caramel: #ad8060;
+  --cream: #f5f0e9;
+  --green: #4e896e;
+  --amber: #c58c34;
+  --red: #c86860;
+  --radius-card: 18px;
+  --radius-control: 12px;
+  --shadow-card: 0 8px 28px rgb(57 40 25 / 7%);
+  font-family: "DM Sans", "Segoe UI", sans-serif;
+}

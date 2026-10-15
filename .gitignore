@@ -1,0 +1,6 @@
+next/node_modules/
+next/dist/
+next/.vite/
+next/.vercel/
+next/.env*
+!next/.env.example
