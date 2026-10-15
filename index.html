@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f7f5f1" />
+  <meta name="description" content="BrewMaster coffee shop management dashboard" />
+  <title>BrewMaster — Brew smarter. Manage better.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+  <link rel="stylesheet" href="./auth.css" />
+  <link rel="stylesheet" href="./ux.css" />
+  <link rel="stylesheet" href="./motion.css" />
+  <link rel="stylesheet" href="./modules.css" />
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-bar"></span></div>
+  <main class="auth-screen" id="auth-screen">
+    <header class="landing-nav">
+      <a class="brand landing-brand" href="#home" data-auth-view="home">
+        <span class="brand-mark"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M8 12h18v11a8 8 0 0 1-8 8h-2a8 8 0 0 1-8-8V12Z"/><path d="M26 15h2a4 4 0 0 1 0 8h-3M12 6c2 1 2 3 0 4m7-5c2 1 2 3 0 4m7-3c2 1 2 3 0 4"/></svg></span>
+        <span><strong>BrewMaster</strong><small>BREW SMARTER. MANAGE BETTER.</small></span>
+      </a>
+      <nav><a href="#features" data-scroll="features">Features</a><a href="#how-it-works" data-scroll="how-it-works">How it works</a><button class="btn btn-quiet" data-auth-view="login">Log in</button><button class="btn btn-primary" data-auth-view="login">Get started <span>→</span></button></nav>
+    </header>
+    <section class="landing-view" id="landing-view">
+      <section class="landing-hero">
+        <div class="hero-copy"><span class="hero-kicker"><i></i> YOUR COFFEE SHOP, IN GOOD HANDS</span><h1>Make room for<br /><em>better mornings.</em></h1><p>One calm, clear workspace for your orders, team, menu, and the little details that keep your coffee shop moving.</p><div class="hero-actions"><button class="btn btn-primary btn-large" data-auth-view="login">Explore your dashboard <span>→</span></button><a class="text-link" href="#features" data-scroll="features">Take a look around <span>↓</span></a></div><div class="hero-proof"><div class="avatar-stack"><i>AM</i><i>DS</i><i>RK</i><i>+</i></div><span>Made for the people behind<br />your favorite cup.</span></div></div>
+        <div class="hero-visual"><div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div><div class="coffee-sun"></div><div class="hero-note note-sales"><span class="note-icon">↗</span><span><small>Today's sales</small><strong>₹18,420</strong></span><b>+12.5%</b></div><div class="hero-note note-orders"><span class="note-icon">▤</span><span><small>Orders served</small><strong>158 today</strong></span></div><div class="cup-illustration"><div class="steam steam-a"></div><div class="steam steam-b"></div><div class="cup-handle"></div><div class="cup-body"><span class="cup-logo">B</span></div><div class="cup-saucer"></div></div><div class="hero-caption"><span class="caption-mark">✳</span><span><strong>A little less admin.</strong><small>A lot more time for the good stuff.</small></span></div></div>
+      </section>
+      <section class="landing-strip" id="features"><div><span class="strip-icon">▦</span><strong>See the whole day</strong><small>Sales and shop pulse at a glance</small></div><div><span class="strip-icon">☷</span><strong>Keep service flowing</strong><small>Orders, menu, and stock together</small></div><div><span class="strip-icon">♧</span><strong>Look after your people</strong><small>Customers and team in one place</small></div><div><span class="strip-icon">▥</span><strong>Make thoughtful moves</strong><small>Useful trends without the clutter</small></div></section>
+      <section class="landing-bottom" id="how-it-works"><div><span class="hero-kicker">SIMPLE FROM THE FIRST CUP</span><h2>From first order<br />to closing time.</h2><p>Open your shop dashboard, take a quick look at the day, then get back to what you do best.</p></div><div class="steps"><div><b>01</b><span><strong>Sign in to your workspace</strong><small>Use the demo access button. No account setup needed.</small></span></div><div><b>02</b><span><strong>Find what needs attention</strong><small>Orders, low stock, and sales sit in one clear view.</small></span></div><div><b>03</b><span><strong>Make it yours</strong><small>Try the controls. Your demo changes save in this browser.</small></span></div><button class="btn btn-primary" data-auth-view="login">Open BrewMaster <span>→</span></button></div></section>
+      <footer class="landing-footer"><a href="#home" data-auth-view="home">BrewMaster</a><span>Thoughtfully made for independent coffee shops.</span><button data-auth-view="login">Demo sign in</button></footer>
+    </section>
+    <section class="login-view" id="login-view" hidden>
+      <div class="login-backdrop"><div class="login-bean bean-one"></div><div class="login-bean bean-two"></div><div class="login-bean bean-three"></div><p>“Great coffee is a ritual.<br />Great service makes it a habit.”</p><span>THE BREWMASTER WAY</span></div>
+      <div class="login-panel"><button class="back-link" data-auth-view="home">← Back to home</button><div class="login-heading"><span class="brand-mark"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M8 12h18v11a8 8 0 0 1-8 8h-2a8 8 0 0 1-8-8V12Z"/><path d="M26 15h2a4 4 0 0 1 0 8h-3M12 6c2 1 2 3 0 4m7-5c2 1 2 3 0 4m7-3c2 1 2 3 0 4"/></svg></span><div><span class="hero-kicker">WELCOME BACK</span><h1>Your shop is waiting.</h1><p>Sign in to pick up where the good work happens.</p></div></div>
+        <form id="login-form" class="login-form"><label class="field"><span>Email address</span><input id="login-email" type="email" autocomplete="username" placeholder="you@yourcoffeeshop.com" required /></label><label class="field password-field"><span>Password</span><div><input id="login-password" type="password" autocomplete="current-password" placeholder="At least 6 characters" minlength="6" required /><button type="button" id="password-toggle" aria-label="Show password">Show</button></div></label><div class="login-options"><label><input type="checkbox" id="remember-me" checked /> Keep me signed in</label><button type="button" class="link-button" data-action="forgot-password">Forgot password?</button></div><button class="btn btn-primary login-submit" type="submit">Sign in <span>→</span></button></form>
+        <div class="demo-access"><div><span class="demo-check">✓</span><span><strong>Just exploring?</strong><small>Jump into the sample shop instantly.</small></span></div><button class="btn demo-button" id="demo-login">Continue with demo <span>→</span></button></div><p class="login-privacy">Demo mode · No real account or password is created.</p>
+      </div>
+    </section>
+  </main>
+  <div class="app-shell is-hidden">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#dashboard" aria-label="BrewMaster home">
+        <span class="brand-mark"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M8 12h18v11a8 8 0 0 1-8 8h-2a8 8 0 0 1-8-8V12Z"/><path d="M26 15h2a4 4 0 0 1 0 8h-3M12 6c2 1 2 3 0 4m7-5c2 1 2 3 0 4m7-3c2 1 2 3 0 4"/></svg></span>
+        <span><strong>BrewMaster</strong><small>ADMIN DASHBOARD</small></span>
+      </a>
+      <div class="shop-switch"><span class="shop-avatar">B</span><span><strong>Bean &amp; Bloom</strong><small>Indiranagar, Bengaluru</small></span><span class="chevron">⌄</span></div>
+      <div class="nav-label">WORKSPACE</div>
+      <nav class="nav-list" aria-label="Main navigation">
+        <a href="#dashboard" data-page="dashboard" class="nav-link active"><span class="nav-icon">▦</span>Dashboard</a>
+        <a href="#pos" data-page="pos" class="nav-link"><span class="nav-icon">▣</span>Point of sale</a>
+        <a href="#orders" data-page="orders" class="nav-link"><span class="nav-icon">▤</span>Orders<span class="nav-count" id="open-order-count">8</span></a>
+        <a href="#kitchen" data-page="kitchen" class="nav-link"><span class="nav-icon">◷</span>Kitchen display</a>
+        <a href="#menu" data-page="menu" class="nav-link"><span class="nav-icon">☷</span>Menu</a>
+        <a href="#customers" data-page="customers" class="nav-link"><span class="nav-icon">♧</span>Customers</a>
+        <a href="#inventory" data-page="inventory" class="nav-link"><span class="nav-icon">▧</span>Inventory<span class="nav-dot"></span></a>
+        <a href="#staff" data-page="staff" class="nav-link"><span class="nav-icon">♙</span>Staff</a>
+        <a href="#analytics" data-page="analytics" class="nav-link"><span class="nav-icon">▥</span>Analytics</a>
+        <button class="nav-link nav-button" data-action="open-copilot"><span class="nav-icon">✳</span>Business copilot<span class="demo-nav-label">DEMO</span></button>
+      </nav>
+      <div class="nav-label settings-label">PREFERENCES</div>
+      <a href="#settings" data-page="settings" class="nav-link"><span class="nav-icon">⚙</span>Settings</a>
+      <div class="sidebar-bottom">
+        <div class="help-card"><span class="help-icon">✳</span><strong>Need a hand?</strong><p>Our team is always brewing up answers.</p><button data-action="help">Visit help centre <span>↗</span></button></div>
+        <button class="profile"><span class="profile-avatar">JD</span><span><strong>John Doe</strong><small>Shop Manager</small></span><span class="chevron">···</span></button>
+      </div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobile-menu" aria-label="Open navigation">☰</button>
+        <div class="breadcrumbs"><span>Workspace</span><b>/</b><strong id="crumb-title">Dashboard</strong></div>
+        <div class="top-actions">
+          <label class="global-search"><span>⌕</span><input id="global-search" placeholder="Search anything..." aria-label="Search anything" /><kbd>⌘ K</kbd></label>
+          <button class="icon-button" id="theme-toggle" title="Toggle appearance" aria-label="Toggle appearance">◐</button>
+          <div class="notification-wrap"><button class="icon-button notification-button" id="notification-button" aria-label="Notifications">♧<i></i></button><div class="notification-popover" id="notification-popover"><strong>You're all caught up</strong><p>New alerts will appear here.</p></div></div>
+          <span class="top-divider"></span><button class="top-profile"><span class="profile-avatar">JD</span><span class="top-profile-name">John Doe</span><span class="chevron">⌄</span></button>
+        </div>
+      </header>
+      <section class="page-content" id="page-content" aria-live="polite"></section>
+      <footer class="footer"><span>© 2025 BrewMaster</span><span>Made for the love of coffee <b>·</b> Demo workspace</span></footer>
+    </main>
+  </div>
+  <div class="toast-region" id="toast-region" aria-live="polite"></div>
+  <dialog id="app-dialog" class="app-dialog"><form method="dialog"><button class="dialog-close" aria-label="Close">×</button></form><div id="dialog-content"></div></dialog>
+  <script src="./app.js"></script>
+</body>
+</html>
